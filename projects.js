@@ -8,7 +8,7 @@
   const blank = { prototype: '', duration: '', role: '', methods: '', intro: '', overview: '', problem: '', hmw: '', research: '', insights: [], process: [], concept: '', iterations: '', prototypes: '', solution: '', outcome: '', learnings: '' };
   const P = (slug, title, kind, b, c, extra) => Object.assign({ slug, title, kind, behance: B + b, cover: C + c }, blank, extra || {});
   window.PROJECTS = [
-    Object.assign({}, blank, { slug: 'goalak', title: 'Goalak', kind: 'Strategic UX', page: 'project-goalak.dc.html', behance: 'https://www.behance.net/dheerajarya1', cover: 'assets/goalak-cover-2.jpg',
+    Object.assign({}, blank, { slug: 'goalak', title: 'Goalak', kind: 'Strategic UX', page: 'project-goalak.dc.html', behance: 'https://www.behance.net/gallery/258071991/Strategic-UX-Financial-Goal-Planning-App', cover: 'assets/goalak-cover-2.jpg',
       duration: '8 weeks', role: 'UX strategy · Research · UI', methods: 'Primary interviews · Secondary research · Persona & scenario · Ecosystem & journey mapping · Empathy map · App study · Prototyping · Usability testing',
       intro: 'Paying is solved; saving for a goal is not. Goalak is a smart financial goal-planning app that uses persuasive design (timely nudges, visible progress, small commitments) to help impulsive spenders set realistic goals and stick to them.' }),
     Object.assign({}, blank, { slug: 'dr-reddy', title: 'Dr. Reddy’s Design Task', kind: 'UI & UX', page: 'project-dr-reddy.dc.html', behance: 'https://www.behance.net/gallery/259303317/Dr-Reddy-Design-Task', cover: 'assets/dr-cover.jpg',

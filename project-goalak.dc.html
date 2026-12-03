@@ -92,13 +92,13 @@ a{color:#201e1d;text-decoration:none;}
         </sc-for>
       </nav>
 
-      <a data-gk-hide-m="" href="https://www.behance.net/dheerajarya1" target="_blank" rel="noopener" style="align-self:flex-start;display:flex;align-items:center;gap:10px;padding:11px 18px;border-radius:999px;border:1px solid rgba(32,30,29,.25);font-size:14px;"><span>View on Behance</span><span>↗</span></a>
+      <a data-gk-hide-m="" href="https://www.behance.net/gallery/258071991/Strategic-UX-Financial-Goal-Planning-App" target="_blank" rel="noopener" style="align-self:flex-start;display:flex;align-items:center;gap:10px;padding:11px 18px;border-radius:999px;border:1px solid rgba(32,30,29,.25);font-size:14px;"><span>View on Behance</span><span>↗</span></a>
     </aside>
 
     <main style="flex:999 1 560px;min-width:0;display:flex;flex-direction:column;gap:40px;">
       <div data-gk-stack="" ref="{{ stackRef }}" style="display:flex;flex-direction:column;border-radius:18px;overflow:hidden;background:#e5f2fc;box-shadow:0 30px 80px -50px rgba(9,76,114,.45);">
         <sc-for list="{{ tiles }}" as="t" hint-placeholder-count="2">
-          <img src="{{ t.src }}" alt="{{ t.alt }}" loading="{{ t.ld }}" decoding="async" style="display:block;width:100%;height:auto;aspect-ratio:1707 / 2048;">
+          <img src="{{ t.src }}" alt="{{ t.alt }}" loading="{{ t.ld }}" decoding="async" style="display:block;width:100%;height:auto;aspect-ratio:1458 / 2048;">
         </sc-for>
       </div>
 
@@ -119,15 +119,13 @@ a{color:#201e1d;text-decoration:none;}
 <script type="text/x-dc" data-dc-script data-props='{}'>
 class Component extends DCLogic {
   state = { list: window.PROJECTS || null };
-  H = 32768; W = 1707; TILE = 2048; N = 16;
+  H = 32768; W = 1458; TILE = 2048; N = 16;
   PH = [
-    ['Introduction', [['Overview', 0], ['Problem statement', 3130]]],
-    ['Process', [['Project timeline', 4980]]],
-    ['Research', [['Primary research · interviews', 5860], ['Secondary research', 7180]]],
-    ['Synthesis', [['User persona', 7820], ['Scenario', 8960], ['Ecosystem map', 10080], ['Journey map', 11980], ['Empathy map', 12950], ['App study', 14080], ['Insights', 15400], ['HMW & design goals', 16384]]],
-    ['Design', [['Visual language', 17230], ['Introducing Goalak', 18432]]],
-    ['Prototype', [['Task 1 · Guided investing', 19380], ['Task 2 · Stay on track', 22000], ['Task 3 · Pay with gold', 25050], ['Task 4 · Proof of ownership', 27100]]],
-    ['Validation', [['Usability testing', 29150], ['Findings', 31260], ['Outcome', 32200]]],
+    ['Introduction', [['Overview', 0], ['Problem statement', 800], ['Behavioural impact', 2160]]],
+    ['Research', [['Primary research', 3520], ['User persona', 4500], ['Scenario', 5380], ['Ecosystem map', 6100], ['Journey map', 7620], ['Empathy map', 8560], ['Insights', 9390]]],
+    ['Design', [['Visual language', 10160], ['Low-fidelity wireframes', 11040], ['Budgets', 11880]]],
+    ['Features', [['Transaction logs', 16050], ['My goals', 22850], ['Progress reviews', 26860], ['Pay quiz', 28810], ['Check-in your money', 29910]]],
+    ['Close', [['Thank you', 32500]]],
   ];
   stackRef = el => { this.stack = el; };
   scrollRef = el => {
