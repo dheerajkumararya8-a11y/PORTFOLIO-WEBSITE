@@ -194,7 +194,7 @@ class Component extends DCLogic {
     const tiles = [];
     for (let k = 0; k < this.N; k++) {
       const h = Math.min(this.TILE, this.H - k * this.TILE);
-      tiles.push({ src: 'assets/goalak/g' + String(k).padStart(2, '0') + '.jpg', alt: 'Goalak case study, part ' + (k + 1) + ' of ' + this.N, ld: k < 2 ? 'eager' : 'lazy' });
+      tiles.push({ src: 'assets/goalak-v2/g' + String(k).padStart(2, '0') + '.jpg', alt: 'Goalak case study, part ' + (k + 1) + ' of ' + this.N, ld: k < 2 ? 'eager' : 'lazy' });
     }
     const phases = this.PH.map(([title, items], k) => ({
       id: 'ph' + k, n: String(k + 1).padStart(2, '0'), title, go: this.jump(items[0][1]),
