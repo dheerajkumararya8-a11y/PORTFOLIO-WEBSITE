@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chhanak · Dheeraj Kumar Arya</title>
+<script src="./support.js"></script>
+<script src="transition.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>html,body{background:#000000;}</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&amp;family=Geist+Mono:wght@400;500&amp;display=swap">
+<script src="projects.js"></script>
+<style>
+html.dka-dark,html.dka-dark body{background:#000000;}
+html.dka-dark [data-root]{filter:invert(1);}
+html.dka-dark [data-root] img{filter:invert(1);}
+html,body{height:100%;}
+body{margin:0;overflow:hidden;background:#ffffff;color:#0b0c0a;font-family:'Geist',sans-serif;-webkit-font-smoothing:antialiased;}
+a{color:#201e1d;text-decoration:none;}
+::selection{background:#201e1d;color:#ffffff;}
+
+[data-gk-link]{display:flex;align-items:center;gap:10px;padding:7px 10px;border-radius:8px;font-size:14px;line-height:1.3;color:#6b6766;transition:background-color .35s cubic-bezier(.22,1,.36,1),color .35s;}
+[data-gk-link]:hover{background:#f4f2ef;color:#201e1d;}
+[data-gk-link][data-on]{background:#f3f4f6;color:#1e1708;}
+[data-gk-link][data-on]::before{background:#493f2f;}
+[data-gk-link]::before{content:"";flex:none;width:5px;height:5px;border-radius:9px;background:#d6d3d1;transition:background-color .35s;}
+[data-gk-phase]{display:flex;flex-direction:column;gap:2px;}
+[data-gk-phead]{display:flex;align-items:baseline;gap:10px;padding:8px 10px;border-radius:8px;font-size:15px;font-weight:500;color:#201e1d;}
+[data-gk-phead]:hover{background:#f4f2ef;}
+[data-gk-phead] span:first-child{font-family:'Geist Mono',monospace;font-size:11px;letter-spacing:.1em;color:#9ea4a8;}
+[data-gk-phase][data-open] [data-gk-phead]{color:#1e1708;}
+[data-gk-phase][data-open] [data-gk-phead] span:first-child{color:#493f2f;}
+[data-gk-phase]:not([data-open]) [data-gk-subs]{display:none;}
+[data-gk-subs]{display:flex;flex-direction:column;gap:1px;padding:2px 0 8px 22px;}
+
+@media (min-width:900px){
+  [data-gk-aside]{position:sticky;top:96px;max-height:calc(100vh - 116px);overflow-y:auto;overscroll-behavior:auto;scrollbar-width:thin;}
+}
+@media (max-width:899px){
+  [data-gk-aside]{position:sticky;top:73px;z-index:6;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);margin:0 calc(-1 * clamp(16px,4vw,40px));padding:10px clamp(16px,4vw,40px) !important;border-bottom:1px solid rgba(32,30,29,.08);gap:10px !important;}
+  [data-gk-hide-m]{display:none !important;}
+  [data-gk-nav]{flex-direction:row !important;overflow-x:auto;gap:6px !important;scrollbar-width:none;}
+  [data-gk-subs]{display:none !important;}
+  [data-gk-phead]{white-space:nowrap;border:1px solid rgba(32,30,29,.14);border-radius:999px;padding:7px 14px;font-size:13px;}
+  [data-gk-phase][data-open] [data-gk-phead]{background:#f3f4f6;border-color:#d8d4ce;}
+}
+</style>
+</helmet>
+<div data-root="" data-gk-scroll="" ref="{{ scrollRef }}" style="position:absolute;inset:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;background:#ffffff;color:#0b0c0a;font-family:'Geist',sans-serif;">
+
+  <header style="position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px clamp(16px,4vw,40px);background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid rgba(32,30,29,.1);">
+    <a href="index.html#hero" style="font-size:17px;font-weight:500;letter-spacing:-.03em;color:#201e1d;">Dheeraj</a>
+    <div style="display:flex;align-items:center;gap:16px;">
+      <a href="index.html#hero" style="display:flex;align-items:center;gap:10px;font-family:'Geist Mono',monospace;font-size:13px;letter-spacing:.08em;color:#505458;"><span>←</span><span>Back to home</span></a>
+    </div>
+  </header>
+
+  <div style="max-width:1480px;margin:0 auto;padding:24px clamp(16px,4vw,40px) 96px;display:flex;flex-wrap:wrap;align-items:flex-start;gap:clamp(20px,3vw,48px);">
+
+    <aside data-gk-aside="" style="flex:1 1 260px;max-width:310px;min-width:0;display:flex;flex-direction:column;gap:22px;padding:8px 0;">
+      <div data-gk-hide-m="" style="display:flex;flex-direction:column;gap:12px;">
+        <span style="font-family:'Geist Mono',monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#9ea4a8;">Project {{ num }} / {{ total }}</span>
+        <h1 style="margin:0;font-weight:500;font-size:clamp(32px,3.2vw,46px);line-height:.98;letter-spacing:-.045em;color:#201e1d;">Chhanak <span style="color:#787163;">छनक</span></h1>
+        <span style="align-self:flex-start;display:inline-flex;padding:5px 12px;border-radius:999px;background:#f3f4f6;color:#1e1708;font-family:'Geist Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;">Type design</span>
+        <p style="margin:0;font-size:15px;line-height:1.5;color:#505458;text-wrap:pretty;">A slim and sleek Devanagari typeface, born from a typewalk through local signage.</p>
+        <div style="display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:13px;line-height:1.4;">
+          <span style="font-family:'Geist Mono',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#9ea4a8;padding-top:2px;">Type</span><span style="color:#201e1d;">Devanagari display typeface</span>
+          <span style="font-family:'Geist Mono',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#9ea4a8;padding-top:2px;">Methods</span><span style="color:#201e1d;">Typewalk, lettering study, sketching, Glyphs</span>
+          <span style="font-family:'Geist Mono',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#9ea4a8;padding-top:2px;">Role</span><span style="color:#201e1d;">Type designer</span>
+        </div>
+      </div>
+
+      <div data-gk-hide-m="" style="display:flex;flex-direction:column;gap:8px;">
+        <div style="display:flex;justify-content:space-between;font-family:'Geist Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#9ea4a8;"><span>Case study</span><span data-gk-pct="">0%</span></div>
+        <div style="height:3px;border-radius:9px;background:#f0eeec;overflow:hidden;"><div data-gk-bar="" style="height:100%;width:0%;background:#493f2f;border-radius:9px;transition:width .2s linear;"></div></div>
+      </div>
+
+      <nav data-gk-nav="" style="display:flex;flex-direction:column;gap:4px;">
+        <sc-for list="{{ phases }}" as="ph" hint-placeholder-count="7">
+          <div data-gk-phase="" data-pid="{{ ph.id }}">
+            <a data-gk-phead="" href="#" onClick="{{ ph.go }}"><span>{{ ph.n }}</span><span>{{ ph.title }}</span></a>
+            <div data-gk-subs="">
+              <sc-for list="{{ ph.items }}" as="it" hint-placeholder-count="2">
+                <a data-gk-link="" data-y="{{ it.y }}" href="#" onClick="{{ it.go }}">{{ it.label }}</a>
+              </sc-for>
+            </div>
+          </div>
+        </sc-for>
+      </nav>
+
+      <div data-gk-hide-m="" style="display:flex;flex-wrap:wrap;gap:8px;"><a href="https://www.behance.net/gallery/255811885/Chhanak-Type-Design" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:10px;padding:11px 18px;border-radius:999px;border:1px solid rgba(32,30,29,.25);font-size:14px;"><span>Behance</span><span>↗</span></a></div>
+    </aside>
+
+    <main style="flex:999 1 560px;min-width:0;display:flex;flex-direction:column;gap:40px;">
+      <div data-gk-stack="" ref="{{ stackRef }}" style="display:flex;flex-direction:column;border-radius:18px;overflow:hidden;background:#f4f4f4;box-shadow:0 30px 80px -50px rgba(0,0,0,.4);">
+        <sc-for list="{{ tiles }}" as="t" hint-placeholder-count="2">
+          <img src="{{ t.src }}" alt="{{ t.alt }}" loading="{{ t.ld }}" decoding="async" style="display:block;width:100%;height:auto;aspect-ratio:1920 / 2056;"></img>
+        </sc-for>
+      </div>
+
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px;">
+        <a href="{{ prev.url }}" style="display:flex;flex-direction:column;gap:10px;padding:26px;border-radius:16px;background:#f3f2f2;">
+          <span style="font-family:'Geist Mono',monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.7;">← Previous</span>
+          <span style="font-size:clamp(20px,2.2vw,28px);letter-spacing:-.035em;line-height:1.1;">{{ prev.title }}</span>
+        </a>
+        <a href="{{ next.url }}" style="display:flex;flex-direction:column;gap:10px;padding:26px;border-radius:16px;background:#201e1d;color:#ffffff;">
+          <span style="font-family:'Geist Mono',monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.7;">Next project →</span>
+          <span style="font-size:clamp(20px,2.2vw,28px);letter-spacing:-.035em;line-height:1.1;">{{ next.title }}</span>
+        </a>
+      </div>
+    </main>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{}'>
+class Component extends DCLogic {
+  state = { list: window.PROJECTS || null };
+  H = 28784; W = 1920; TILE = 2056; N = 14;
+  PH = [
+    ["Introduction", [["Overview", 0], ["Typewalk", 1500]]],
+    ["Research", [["Signage study", 4700]]],
+    ["Concept", [["Wordmark", 7500], ["Glyphs", 8600], ["Glyph exploration", 10600], ["Letter base", 11500]]],
+    ["Iterations", [["First iteration", 12300], ["Stroke & grid study", 15700], ["Type structure", 16400]]],
+    ["Typeface", [["Vowels", 18850], ["Varnamala", 19700], ["Matra", 22700]]],
+    ["Application", [["Posters", 23400], ["Closing", 28100]]],
+  ];
+  stackRef = el => { this.stack = el; };
+  scrollRef = el => {
+    if (this.sc === el) return;
+    if (this.sc && this.onScroll) this.sc.removeEventListener('scroll', this.onScroll);
+    this.sc = el;
+    if (el && this.onScroll) el.addEventListener('scroll', this.onScroll, { passive: true });
+  };
+  vh() { return this.sc ? this.sc.clientHeight : innerHeight; }
+  top0() { return this.sc ? this.sc.getBoundingClientRect().top : 0; }
+  jump = y => e => {
+    if (e) e.preventDefault();
+    const s = this.stack; if (!s) return;
+    const sc = this.sc || document.scrollingElement;
+    const top = sc.scrollTop + s.getBoundingClientRect().top - this.top0() + (y / this.H) * s.offsetHeight - (innerWidth < 900 ? 130 : 88);
+    sc.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
+  };
+  spy = () => {
+    const s = this.stack; if (!s) return;
+    const r = s.getBoundingClientRect(), h = s.offsetHeight || 1, vh = this.vh(), t = r.top - this.top0();
+    const y = ((vh * 0.3 - t) / h) * this.H;
+    const pct = Math.max(0, Math.min(1, (vh - t) / h));
+    const bar = document.querySelector('[data-gk-bar]'), lbl = document.querySelector('[data-gk-pct]');
+    if (bar) bar.style.width = (pct * 100).toFixed(1) + '%';
+    if (lbl) lbl.textContent = Math.round(pct * 100) + '%';
+    let cur = null;
+    document.querySelectorAll('[data-gk-link]').forEach(a => { if (+a.dataset.y <= y + 1) cur = a; });
+    if (!cur) cur = document.querySelector('[data-gk-link]');
+    if (cur === this.cur) return;
+    this.cur = cur;
+    document.querySelectorAll('[data-gk-link][data-on]').forEach(a => a.removeAttribute('data-on'));
+    document.querySelectorAll('[data-gk-phase][data-open]').forEach(p => p.removeAttribute('data-open'));
+    if (cur) {
+      cur.setAttribute('data-on', '');
+      const ph = cur.closest('[data-gk-phase]');
+      if (ph) {
+        ph.setAttribute('data-open', '');
+        if (innerWidth < 900) { const hd = ph.querySelector('[data-gk-phead]'), nav = ph.parentElement; if (hd && nav) nav.scrollTo({ left: ph.offsetLeft - 8, behavior: 'smooth' }); }
+      }
+    }
+  };
+  componentDidMount() {
+    this.onScroll = () => { if (this.q) return; this.q = true; requestAnimationFrame(() => { this.q = false; this.spy(); }); };
+    if (this.sc) this.sc.addEventListener('scroll', this.onScroll, { passive: true });
+    window.addEventListener('scroll', this.onScroll, { passive: true });
+    window.addEventListener('resize', this.onScroll);
+    setTimeout(this.spy, 60);
+    if (!window.__dkaTheme) {
+      window.__dkaTheme = true;
+      document.documentElement.classList.add('dka-dark');
+      document.addEventListener('click', e => {
+        if (!(e.target.closest && e.target.closest('[data-theme-btn]'))) return;
+        const on = document.documentElement.classList.toggle('dka-dark');
+        try { localStorage.setItem('dka-theme', on ? 'dark' : 'light'); } catch (er) {}
+      });
+    }
+    if (!this.state.list) this.t = setInterval(() => { if (window.PROJECTS) { clearInterval(this.t); this.setState({ list: window.PROJECTS }); } }, 30);
+  }
+  componentDidUpdate() { this.cur = null; this.spy(); }
+  componentWillUnmount() { if (this.sc) this.sc.removeEventListener('scroll', this.onScroll); window.removeEventListener('scroll', this.onScroll); window.removeEventListener('resize', this.onScroll); clearInterval(this.t); }
+  renderVals() {
+    const list = this.state.list || [];
+    const i = Math.max(0, list.findIndex(x => x.slug === 'chhanak')), n = list.length || 1;
+    const url = q => q ? (window.projectUrl ? window.projectUrl(q) : '#') : '#';
+    const prev = list[(i - 1 + n) % n], next = list[(i + 1) % n];
+    const tiles = [];
+    for (let k = 0; k < this.N; k++) {
+      const h = Math.min(this.TILE, this.H - k * this.TILE);
+      tiles.push({ src: 'assets/ty-board/t' + String(k).padStart(2, '0') + '.jpg', alt: "Chhanak case study, part " + (k + 1) + ' of ' + this.N, ld: k < 2 ? 'eager' : 'lazy' });
+    }
+    const phases = this.PH.map(([title, items], k) => ({
+      id: 'ph' + k, n: String(k + 1).padStart(2, '0'), title, go: this.jump(items[0][1]),
+      items: items.map(([label, y]) => ({ label, y: String(y), go: this.jump(y) })),
+    }));
+    return {
+      phases, tiles, stackRef: this.stackRef, scrollRef: this.scrollRef,
+      num: String(i + 1).padStart(2, '0'), total: String(n).padStart(2, '0'),
+      prev: { title: prev ? prev.title : '', url: url(prev) }, next: { title: next ? next.title : '', url: url(next) },
+    };
+  }
+}
+</script>
+</body>
+</html>
